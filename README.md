@@ -17,22 +17,13 @@ I built auth-vault to provide a secure, modular, and easy-to-audit authenticatio
 Show Code
 Download diagram SVG
 
-🛠️ Tech Stack
-
-(Update these to match your exact implementation)
-• Runtime / Language: Node.js / Python / Go
-• Framework: Express / FastAPI / NestJS
-• Database: PostgreSQL / MongoDB / SQLite
-• Cache / Token Store: Redis (optional, for token blacklisting & rate limiting)
-• Security: jsonwebtoken / PyJWT, bcrypt / argon2
-
 🚀 Getting Started
 
 
 1. Clone the Repository
 
 bash
-git clone https://github.com/your-username/auth-vault.git
+git clone https://github.com/TdDebugger/auth-vault.git
 cd auth-vault
 Use code with caution.
 
