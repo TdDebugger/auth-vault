@@ -1,4 +1,11 @@
-node_modules/
-dist/
-users.json
-.env
+node_modules/\ndist/\nusers.json\n.env
+
+# Common OS, log, and local env files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env.local
+.env.*.local
+*.log
+*.bak
+*.swp
